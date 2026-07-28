@@ -1,0 +1,93 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #0c242c;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  position: fixed; /* Keeps it locked to the left side */
+  top: 0;
+  left: 0;
+}
+
+.sidebar-header {
+  padding: 30px 20px;
+}
+
+.sidebar-header h2 {
+  font-size: 20px;
+  margin: 0 0 5px 0;
+}
+
+.sidebar-header p {
+  font-size: 12px;
+  color: #a0b2b8;
+  margin: 0;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px;
+}
+
+.nav-item {
+  color: #a0b2b8;
+  text-decoration: none;
+  padding: 12px 20px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  color: white;
+}
+
+/* This targets the active page link (e.g., when we are on Products) */
+.nav-item.active {
+  background-color: #116970;
+  color: white;
+}
+
+
+/* Make sidebar full height */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push logout to bottom */
+.sidebar-logout {
+  margin-top: auto;
+  padding: 20px;
+}
+
+/* Logout button */
+.logout-btn {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #d53141;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.logout-btn:hover {
+  background-color: #b02a37;
+  transform: translateY(-1px);
+}

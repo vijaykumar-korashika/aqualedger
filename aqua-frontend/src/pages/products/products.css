@@ -1,0 +1,508 @@
+/* =========================================
+   Products Page
+========================================= */
+
+.products-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 30px;
+  background: #f5f8f9;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   Header
+========================================= */
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.products-header h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.products-header p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.user-info {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+
+/* =========================================
+   Summary Cards
+========================================= */
+
+.product-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.summary-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5eeee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.summary-box span {
+  display: block;
+  color: #6b7280;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.summary-box strong {
+  font-size: 24px;
+  color: #118a8b;
+}
+
+
+/* =========================================
+   Controls
+========================================= */
+
+.products-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5eeee;
+  margin-bottom: 22px;
+}
+
+.products-controls label {
+  display: block;
+  margin-bottom: 7px;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.product-search {
+  width: 350px;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.product-search:focus {
+  border-color: #118a8b;
+}
+
+
+/* =========================================
+   Add Button
+========================================= */
+
+.add-product-btn {
+  height: 42px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 7px;
+  background: #118a8b;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-product-btn:hover {
+  background: #0b7071;
+}
+
+
+/* =========================================
+   Table Card
+========================================= */
+
+.products-table-card {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5eeee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+
+/* =========================================
+   Table Header
+========================================= */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #edf2f2;
+}
+
+.table-header h3 {
+  margin: 0;
+  font-size: 17px;
+  color: #1f2937;
+}
+
+.table-header p {
+  margin: 5px 0 0;
+  color: #89949b;
+  font-size: 12px;
+}
+
+.total-badge {
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #e8f7f5;
+  color: #118a8b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   Table
+========================================= */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table-wrapper table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+.table-wrapper th {
+  padding: 13px 15px;
+  text-align: left;
+  background: #f7fbfb;
+  color: #68747c;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table-wrapper td {
+  padding: 15px;
+  border-top: 1px solid #f0f3f3;
+  color: #4f5b62;
+  font-size: 13px;
+}
+
+.table-wrapper tbody tr:hover {
+  background: #f8fcfc;
+}
+
+
+/* =========================================
+   Product Name
+========================================= */
+
+.product-name {
+  color: #1f2937;
+}
+
+.product-code {
+  color: #118a8b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   Stock
+========================================= */
+
+.stock-value {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+
+/* =========================================
+   Status
+========================================= */
+
+.status-active,
+.status-inactive {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-active {
+  background: #e8f7f0;
+  color: #198754;
+}
+
+.status-inactive {
+  background: #fdeaea;
+  color: #d9534f;
+}
+
+
+/* =========================================
+   Empty Row
+========================================= */
+
+.empty-row {
+  text-align: center !important;
+  padding: 40px !important;
+  color: #89949b !important;
+}
+
+
+/* =========================================
+   Popup
+========================================= */
+
+.product-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.product-popup-box {
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: #ffffff;
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-sizing: border-box;
+
+  box-shadow:
+    0 20px 50px
+    rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================
+   Popup Header
+========================================= */
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-bottom: 25px;
+}
+
+.popup-header h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 21px;
+}
+
+.popup-header p {
+  margin: 5px 0 0;
+  color: #89949b;
+  font-size: 12px;
+}
+
+.close-popup {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f3f4f6;
+  color: #6b7280;
+
+  font-size: 22px;
+
+  cursor: pointer;
+}
+
+.close-popup:hover {
+  background: #e5e7eb;
+}
+
+
+/* =========================================
+   Form
+========================================= */
+
+.form-group {
+  flex: 1;
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+
+  color: #374151;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  height: 43px;
+
+  padding: 0 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+
+  outline: none;
+
+  font-size: 13px;
+
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #118a8b;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(17, 138, 139, 0.08);
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+
+/* =========================================
+   Popup Actions
+========================================= */
+
+.popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+
+  margin-top: 10px;
+}
+
+.cancel-btn,
+.save-product-btn {
+  height: 42px;
+  padding: 0 20px;
+
+  border: none;
+  border-radius: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #f1f3f4;
+  color: #4b5563;
+}
+
+.cancel-btn:hover {
+  background: #e5e7eb;
+}
+
+.save-product-btn {
+  background: #118a8b;
+  color: #ffffff;
+}
+
+.save-product-btn:hover {
+  background: #0b7071;
+}
+
+.save-product-btn:disabled,
+.cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 768px) {
+
+  .products-page {
+    padding: 20px 15px;
+  }
+
+  .products-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .product-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .products-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .product-search {
+    width: 100%;
+  }
+
+  .add-product-btn {
+    width: 100%;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .popup-actions {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .save-product-btn {
+    width: 100%;
+  }
+
+}

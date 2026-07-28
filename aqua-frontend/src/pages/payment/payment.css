@@ -1,0 +1,383 @@
+/* =========================================
+   Payments Page
+========================================= */
+
+.payments-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4fafa;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+}
+
+
+/* =========================================
+   Header
+========================================= */
+
+.payments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.payments-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #172b35;
+}
+
+.payments-header p {
+  margin: 7px 0 0;
+  font-size: 13px;
+  color: #7b8790;
+}
+
+.user-info {
+  font-size: 12px;
+  color: #7b8790;
+}
+
+
+/* =========================================
+   Customer Search
+========================================= */
+
+.customer-search-section {
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 25px;
+}
+
+.customer-search-section label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #52616b;
+}
+
+.customer-search-input {
+  width: 100%;
+  height: 44px;
+  padding: 0 15px;
+  box-sizing: border-box;
+
+  border: 1px solid #d9e2e5;
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  font-size: 13px;
+  color: #263238;
+
+  outline: none;
+  transition: 0.2s;
+}
+
+.customer-search-input:focus {
+  border-color: #118a8b;
+  box-shadow: 0 0 0 3px rgba(17, 138, 139, 0.08);
+}
+
+
+/* =========================================
+   No Customer
+========================================= */
+
+.no-customer {
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+
+  color: #777;
+  font-size: 13px;
+}
+
+
+/* =========================================
+   Main Layout
+========================================= */
+
+.payment-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(350px, 1.5fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+
+/* =========================================
+   Card
+========================================= */
+
+.card-box {
+  background: #ffffff;
+  border: 1px solid #e6eeee;
+  border-radius: 8px;
+  padding: 25px;
+  box-sizing: border-box;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.card-box h3 {
+  margin: 0 0 20px;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  color: #1d3038;
+}
+
+
+/* =========================================
+   Customer Account
+========================================= */
+
+.customer-account h2 {
+  margin: 0 0 25px;
+
+  font-size: 19px;
+  font-weight: 700;
+
+  color: #253942;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detail-item span {
+  font-size: 11px;
+  color: #8a969c;
+}
+
+.detail-item strong {
+  font-size: 13px;
+  color: #344850;
+}
+
+.detail-item .outstanding-amount {
+  font-size: 25px;
+  color: #e67e22;
+}
+
+
+/* =========================================
+   Record Payment
+========================================= */
+
+.record-payment {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  color: #58676e;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 11px 13px;
+
+  border: 1px solid #dce5e7;
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.form-group input,
+.form-group select {
+  height: 42px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 75px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #118a8b;
+
+  box-shadow:
+    0 0 0 3px rgba(
+      17,
+      138,
+      139,
+      0.08
+    );
+}
+
+
+/* =========================================
+   Amount Input
+========================================= */
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon span {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #78858b;
+}
+
+.input-with-icon input {
+  padding-left: 30px;
+}
+
+
+/* =========================================
+   After Payment
+========================================= */
+
+.after-payment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 5px;
+  margin-bottom: 20px;
+
+  padding: 14px 16px;
+
+  background: #e4f6f4;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  color: #247c7b;
+}
+
+.after-payment strong {
+  font-size: 13px;
+  color: #118a8b;
+}
+
+
+/* =========================================
+   Save Button
+========================================= */
+
+.save-payment-btn {
+  width: 100%;
+  height: 42px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #21a366;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.save-payment-btn:hover {
+  background: #198754;
+}
+
+.save-payment-btn:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 900px) {
+
+  .payment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-search-section {
+    max-width: 100%;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .payments-page {
+    padding: 20px 15px;
+  }
+
+  .payments-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .payments-header h2 {
+    font-size: 21px;
+  }
+
+  .card-box {
+    padding: 20px;
+  }
+
+  .after-payment {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}

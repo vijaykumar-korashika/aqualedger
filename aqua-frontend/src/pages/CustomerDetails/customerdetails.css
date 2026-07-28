@@ -1,0 +1,609 @@
+/* =========================================================
+   CUSTOMER DETAILS PAGE
+========================================================= */
+
+.customer-details-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 24px 30px;
+  background: #f5f8f9;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.customer-details-page {
+  color: #1f2933;
+}
+
+.customer-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  font-size: 15px;
+  color: #118a8b;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.customer-error {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #f0d1d1;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.customer-error h3 {
+  margin: 0 0 10px;
+  color: #d9534f;
+  font-size: 20px;
+}
+
+.customer-error p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.customer-error button {
+  margin-top: 20px;
+  border: none;
+  background: #118a8b;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.customer-error button:hover {
+  background: #0b7071;
+}
+
+
+/* =========================================================
+   CUSTOMER HEADER
+========================================================= */
+
+.customer-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  background: #ffffff;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+
+  border: 1px solid #e5eeee;
+  border-radius: 12px;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  border: none;
+  background: #e8f7f5;
+  color: #118a8b;
+
+  padding: 8px 13px;
+  margin-bottom: 12px;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #d7f0ed;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================================
+   CUSTOMER NAME
+========================================================= */
+
+.customer-details-header h2 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  color: #1f2933;
+}
+
+.customer-details-header p {
+  margin: 7px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.status-active,
+.status-inactive {
+  padding: 8px 16px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.status-active {
+  background: #e8f7f0;
+  color: #198754;
+}
+
+.status-inactive {
+  background: #fdeaea;
+  color: #d9534f;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.customer-summary-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   SUMMARY CARD
+========================================================= */
+
+.summary-card {
+  background: #ffffff;
+
+  padding: 20px;
+
+  border: 1px solid #e5eeee;
+  border-radius: 10px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 12px;
+  color: #68747c;
+}
+
+.summary-card strong {
+  display: block;
+
+  font-size: 21px;
+  font-weight: 700;
+
+  color: #1f2933;
+}
+
+
+/* =========================================================
+   SUMMARY CARD COLORS
+========================================================= */
+
+.summary-card:nth-child(1) {
+  border-top: 3px solid #e29a35;
+}
+
+.summary-card:nth-child(2) {
+  border-top: 3px solid #159a8c;
+}
+
+.summary-card:nth-child(3) {
+  border-top: 3px solid #2b9d73;
+}
+
+.summary-card:nth-child(4) {
+  border-top: 3px solid #4d82c4;
+}
+
+
+/* =========================================================
+   TABS
+========================================================= */
+
+.tabs-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: #ffffff;
+
+  padding: 8px;
+
+  margin-bottom: 20px;
+
+  border: 1px solid #e5eeee;
+  border-radius: 10px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =========================================================
+   TAB BUTTON
+========================================================= */
+
+.tab-btn {
+  flex: 1;
+
+  border: none;
+
+  background: transparent;
+
+  color: #68747c;
+
+  padding: 11px 18px;
+
+  border-radius: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.tab-btn:hover {
+  background: #f0f8f7;
+  color: #118a8b;
+}
+
+.tab-btn.active {
+  background: #118a8b;
+  color: #ffffff;
+
+  box-shadow:
+    0 3px 8px rgba(17, 138, 139, 0.2);
+}
+
+
+/* =========================================================
+   TAB PANEL
+========================================================= */
+
+.tab-panel {
+  background: #ffffff;
+
+  border: 1px solid #e5eeee;
+  border-radius: 10px;
+
+  padding: 22px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.04);
+
+  margin-bottom: 20px;
+}
+
+.tab-panel h3 {
+  margin: 0 0 18px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: #1f2933;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+
+/* =========================================================
+   DETAILS TABLE
+========================================================= */
+
+.details-table {
+  width: 100%;
+  min-width: 700px;
+
+  border-collapse: collapse;
+}
+
+.details-table thead {
+  background: #f7fbfb;
+}
+
+.details-table th {
+  text-align: left;
+
+  padding: 13px 15px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  color: #68747c;
+
+  border-bottom: 1px solid #e5eeee;
+
+  white-space: nowrap;
+}
+
+.details-table td {
+  padding: 14px 15px;
+
+  font-size: 13px;
+
+  color: #4f5b62;
+
+  border-bottom: 1px solid #f0f3f3;
+}
+
+.details-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.details-table tbody tr:hover {
+  background: #f8fcfc;
+}
+
+.details-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.empty-state {
+  padding: 45px 20px;
+
+  text-align: center;
+
+  background: #fafcfc;
+
+  border-radius: 8px;
+
+  color: #89949b;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.profile-box {
+  width: 100%;
+
+  border: 1px solid #edf2f2;
+
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+.profile-row {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 15px 18px;
+
+  border-bottom: 1px solid #edf2f2;
+}
+
+.profile-row:last-child {
+  border-bottom: none;
+}
+
+.profile-row span {
+  font-size: 13px;
+  color: #68747c;
+}
+
+.profile-row strong {
+  font-size: 13px;
+  color: #1f2933;
+  text-align: right;
+}
+
+
+/* =========================================================
+   CUSTOMER ACTIONS
+========================================================= */
+
+.customer-actions {
+  display: flex;
+  justify-content: flex-end;
+
+  margin-top: 20px;
+}
+
+.primary-btn {
+  border: none;
+
+  background: #118a8b;
+  color: #ffffff;
+
+  padding: 11px 20px;
+
+  border-radius: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: #0b7071;
+}
+
+.primary-btn:active {
+  transform: scale(0.98);
+}
+
+
+/* =========================================================
+   RESPONSIVE - 1200px
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .customer-summary-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .customer-details-page {
+    padding: 20px 15px;
+  }
+
+  .customer-details-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .status-active,
+  .status-inactive {
+    align-self: flex-start;
+  }
+
+  .customer-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs-bar {
+    flex-direction: column;
+  }
+
+  .tab-btn {
+    width: 100%;
+  }
+
+  .profile-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-row strong {
+    text-align: left;
+  }
+
+  .customer-actions {
+    justify-content: stretch;
+  }
+
+  .primary-btn {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - 500px
+========================================================= */
+
+@media (max-width: 500px) {
+
+  .customer-details-page {
+    padding: 15px 10px;
+  }
+
+  .customer-details-header {
+    padding: 18px;
+  }
+
+  .customer-details-header h2 {
+    font-size: 21px;
+  }
+
+  .summary-card {
+    padding: 16px;
+  }
+
+  .summary-card strong {
+    font-size: 19px;
+  }
+
+  .tab-panel {
+    padding: 16px;
+  }
+
+}
